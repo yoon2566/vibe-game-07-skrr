@@ -2,7 +2,7 @@
 
 보스의 준비 동작을 읽고 빈틈을 노리는 2D 액션 게임입니다. AI 코딩 도구로 만들고 고친 2D 횡스크롤 액션 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-07
+- 바로 하기: https://yoon2566.github.io/vibe-game-07-skrr/
 - 조작: A·D 이동 / Space 점프 / X 공격 / Z 대시
 - 살펴볼 점: 2D 스프라이트와 대시·강타 시스템
 
